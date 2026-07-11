@@ -141,3 +141,39 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Electron / electron-vite build output
+dist-electron/
+out/
+.electron-vite/
+
+# electron-builder packaged output and installers
+release/
+release-builds/
+*.exe
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.snap
+*.AppImage
+*.blockmap
+*.zip
+*.tar.gz
+
+# Native module rebuild artifacts (better-sqlite3 / electron-rebuild)
+prebuilds/
+*.node
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,29 @@
+appId: com.narrato.app
+productName: Narrato
+directories:
+  output: release/${version}
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - '**/node_modules/better-sqlite3/**'
+  - '**/node_modules/@github/copilot-*/**'
+win:
+  icon: build/icon.ico
+  target:
+    - nsis
+mac:
+  icon: build/icon.icns
+  target:
+    - dmg
+  category: public.app-category.productivity
+linux:
+  icon: build/icon.png
+  target:
+    - AppImage
+  category: Utility
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true

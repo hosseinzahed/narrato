@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Narrato app icon">
+  <rect width="512" height="512" rx="92" fill="#0A66C2"/>
+  <g fill="#FFFFFF">
+    <rect x="106" y="132" width="58" height="248" rx="14"/>
+    <rect x="272" y="132" width="58" height="248" rx="14"/>
+    <path d="M106 132h58L330 380h-58z"/>
+  </g>
+  <path d="M356 158l78 98-78 98" fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
